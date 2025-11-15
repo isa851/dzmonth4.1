@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+  <form id="form">
+  <div>
+    <input id="title" type="text" name="title" placeholder="Title" />
+    <p class="error" id="titleError"></p>
+  </div>
+
+  <div>
+    <input id="price" type="number" name="price" placeholder="Price" />
+    <p class="error" id="priceError"></p>
+  </div>
+
+  <div>
+    <input id="image" type="text" name="image" placeholder="Image URL" />
+    <p class="error" id="imageError"></p>
+  </div>
+
+  <button id="submitBtn">Отправить</button>
+</form>
+
+<div id="toast"></div>
+
+<div id="container"></div>
+
+<script src="./main.js"></script>
+
+  </body>
+</html>
